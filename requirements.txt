@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Funnel+Display:wght@300..800&family=Lora:ital,wght@0,400..700;1,400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+
+BackEnd:
+    1. Naviagate to the /server folder
+    2. run src/App.py
+    3. in different terminal run python Test_API.py
+    * make sure the API key is properly present in the .env file
+    * Test_API is for testing App.py i.e. the server as API end point
+    * Test.py is for testing the Generate.py i.e. Code generation by GeminiAPI
+
+FrontEnd:
+    1. Navigate to the /frontend folder
+    2. run npm start
